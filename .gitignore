@@ -1,0 +1,48 @@
+# Excluir instrucciones de empaquetado
+empaquetar.md
+
+# Compilación
+bin/
+obj/
+
+# NuGet artifacts
+*.nupkg
+*.snupkg
+
+# Build logs
+*.log
+*.binlog
+
+# IDE / settings de usuario
+.vs/
+*.user
+*.suo
+.idea/
+.vscode/
+
+# Test results / coverage
+TestResults/
+coverage/
+
+# Archivos temporales del sistema
+*.tmp
+*.temp
+*.cache
+
+# Paquetes
+packages/
+
+# Archivos generados por herramientas
+*.tlog
+*.lastcodeanalysissucceeded
+
+# Archivos de publish
+publish/
+artifacts/
+
+# macOS (por si abrís el repo con una herramienta externa)
+.DS_Store
+
+
+# Visual Studio
+.vs

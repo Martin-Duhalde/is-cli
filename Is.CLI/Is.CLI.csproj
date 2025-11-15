@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    
+    <TargetFramework>net9.0</TargetFramework> <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <!-- Tool -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>is</ToolCommandName>
+
+    <!-- NuGet metadata -->
+    <PackageId>Is.Cli</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Martin Duhalde</Authors>
+    <Description>is - developer assistant CLI for is/Cloud projects (build, cloud, AI).</Description>
+    
+     <!-- Recomendados por NuGet -->
+    <PackageProjectUrl>https://github.com/Martin-Duhalde/is-cli</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/tu-usuario/is-cli.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+    <PackageTags>cli;tools;developer;is;cloud;automation</PackageTags>
+
+    <!-- Licencia (ejemplo MIT, cámbiala a lo que realmente uses) -->
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <!-- Readme y icono -->
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+
+    <!-- Opcional pero prolijo -->
+    <PackageReleaseNotes>Initial preview release of the is developer CLI.</PackageReleaseNotes>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+
+    <!-- Copyright -->
+    <Copyright>
+      Copyright (c) Martin Duhalde 2025
+    </Copyright>
+    <Title>is</Title>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Asegura que README e icono se empaquen -->
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="icon.png" Pack="true" PackagePath="\" />
+    <None Remove="is.ico" />
+    <None Remove="iSpectrum.ico" />
+    <None Remove="iSpectrumAppAzul.ico" />
+    <None Remove="iSpectrumAppGris.ico" />
+  </ItemGroup>
+</Project>
